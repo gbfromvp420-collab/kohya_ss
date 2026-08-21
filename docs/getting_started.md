@@ -129,21 +129,23 @@ The LoRA tab's **Image folder** must be the **parent** of one or more concept fo
 <repeats>_<name>
 ```
 
-Example:
+The image files keep their current names. Only the **folder** uses the `<repeats>_<name>` pattern. Do not rename `pcc_person1.png` to `10_pcc_person.png`.
+
+Example if you already have `pcc_person1.png` + `pcc_person1.txt`:
 
 ```text
-C:/ai/datasets/my_lora/
-└── 10_sks_person/
-    ├── photo01.jpg
-    ├── photo01.txt
-    ├── photo02.jpg
-    └── photo02.txt
+C:/ai/datasets/my_lora/          ← set LoRA "Image folder" to this parent
+└── 10_pcc_person/               ← create this folder (10 repeats, concept pcc_person)
+    ├── pcc_person1.png          ← image stays named as-is
+    ├── pcc_person1.txt          ← caption must share the image basename
+    ├── pcc_person2.png
+    └── pcc_person2.txt
 ```
 
-- `10` is how many times each image is repeated per epoch. `sks_person` is the concept name (often your trigger word).
-- Point **Image folder** at `C:/ai/datasets/my_lora`, **not** at `10_sks_person`.
-- Pair each image with a `.txt` (or `.caption`) file of the same name. The caption text is what the trainer learns; if a caption file is missing, the folder name is used instead.
-- 10–30 well-cropped images is enough to try a first LoRA. More images help, but a huge uncaptioned dump usually trains worse.
+- `10` is how many times each image is repeated per epoch. `pcc_person` is the concept name (often your trigger word).
+- Point **Image folder** at `C:/ai/datasets/my_lora`, **not** at `10_pcc_person`.
+- Pair each image with a `.txt` (or `.caption`) file of the same basename (`pcc_person1.png` + `pcc_person1.txt`). The caption text is what the trainer learns; if a caption file is missing, the folder name is used instead.
+- One pair is enough to test the layout. For a real LoRA, 10–30 well-cropped images works better than a huge uncaptioned dump.
 
 Optional: **Utilities → Dreambooth/LoRA Folder preparation** copies a loose image folder into this layout. Details: [image_folder_structure.md](image_folder_structure.md).
 
@@ -156,7 +158,7 @@ Open **LoRA → Training**. You only need these fields for a first run.
 1. **Pretrained model name or path** — a local `.safetensors` / `.ckpt`, or a Hugging Face id such as `stabilityai/stable-diffusion-xl-base-1.0`.
 2. Tick the checkbox that matches that model: **SDXL**, **SD3**, **Flux.1**, and so on. Leave them unchecked for SD 1.5.
 3. **Trained Model output name** — filename stem, for example `my_character_lora` (no extension).
-4. **Image folder** — the parent folder from step 3 (`.../my_lora`, not `.../10_sks_person`).
+4. **Image folder** — the parent folder from step 3 (`.../my_lora`, not `.../10_pcc_person`).
 
 ### Folders
 
