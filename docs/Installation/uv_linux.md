@@ -3,6 +3,8 @@
 Recommended setup for most Linux users.  
 If you have macOS please use **pip method**.
 
+New to Kohya's GUI? See [Getting started](../getting_started.md) for a first-run walkthrough. This page is the full Linux `uv` install reference.
+
 ## Table of Contents
 
 - [Linux – Installation (uv method)](#linux--installation-uv-method)
@@ -17,10 +19,10 @@ If you have macOS please use **pip method**.
 
 ## Prerequisites
 
-- **Python 3.10.9** (or higher, but below 3.13)
+- **Python 3.10 or 3.11** (not 3.12 or newer). `pyproject.toml` requires `>=3.10,<3.12`.
 
 > [!NOTE]
-> The `uv` environment will use the Python version specified in the `.python-version` file at the root of the repository. You can edit this file to change the Python version used by `uv`.
+> The `uv` environment will use the Python version specified in the `.python-version` file at the root of the repository (currently `3.11`). You can edit this file to change the Python version used by `uv`.
 
 - **Git** – Required for cloning the repository
 - **NVIDIA CUDA Toolkit 12.8**
@@ -29,7 +31,7 @@ If you have macOS please use **pip method**.
 
 ## Installation Steps
 
-1. Install Python (Make sure you have Python version 3.10.9 or higher (but lower than 3.11.0) installed on your system.)  
+1. Install Python 3.10 or 3.11.  
    On Ubuntu 22.04 or later:
 
 ```bash

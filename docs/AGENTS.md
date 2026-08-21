@@ -10,15 +10,16 @@ Content-only; no code. Owned jointly by whoever maintains the referenced feature
 
 ## Local Contracts
 
+- `getting_started.md` — beginner install + first LoRA walkthrough; link from the README instead of duplicating it.
 - `Installation/` — per-platform/package-manager install guides (`pip_linux.md`, `pip_windows.md`, `uv_linux.md`, `uv_windows.md`).
 - `LoRA/`, `Finetuning/` — feature-specific guides, each with a `top_level.md` overview.
 - Root-level `*_README.md` / `*_README-ja.md` / `*_README-zh.md` pairs are translated copies — when updating an English doc that has translated siblings, note in the PR that translations are now stale (translations are community-maintained, not auto-synced).
-- `image_folder_structure.md`, `troubleshooting_tesla_v100.md`, `installation_docker.md`, `installation_runpod.md`, `installation_novita.md` are standalone single-topic guides, not part of a series.
+- `getting_started.md`, `image_folder_structure.md`, `troubleshooting_tesla_v100.md`, `installation_docker.md`, `installation_runpod.md`, `installation_novita.md` are standalone single-topic guides, not part of a series.
 
 ## Work Guidance
 
 - New feature guides should follow the existing `<Feature>/top_level.md` pattern rather than a single flat file, if the feature is expected to grow multiple sub-topics (options, troubleshooting, etc.) — otherwise a flat root-level `.md` is fine.
-- Don't duplicate installation steps already covered in the root `README.md`'s Installation Options section; link to it instead.
+- Don't duplicate installation steps already covered in `getting_started.md` or the root `README.md`'s Installation Options section; link to them instead.
 
 ## Verification
 

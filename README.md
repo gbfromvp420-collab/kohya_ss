@@ -11,6 +11,8 @@ This project provides a user-friendly Gradio-based Graphical User Interface (GUI
 Stable Diffusion training empowers users to customize image generation models by fine-tuning existing models, creating unique artistic styles, 
 and training specialized models like LoRA (Low-Rank Adaptation).
 
+**New to this repo?** Start with [Getting started: set up and run](docs/getting_started.md) — install, open the GUI, prepare a dataset, and start a first LoRA. The sections below are the full reference.
+
 Key features of this GUI include:
 *   Easy-to-use interface for setting a wide range of training parameters.
 *   Automatic generation of the command-line interface (CLI) commands required to run the training scripts.
@@ -22,6 +24,7 @@ Support for Linux and macOS is also available. While Linux support is actively m
 
 ## Table of Contents
 
+- [Getting started](docs/getting_started.md)
 - [Installation Options](#installation-options)
   - [Local Installation Overview](#local-installation-overview)
     - [`uv` vs `pip` – What's the Difference?](#uv-vs-pip--whats-the-difference)
@@ -54,6 +57,8 @@ Support for Linux and macOS is also available. While Linux support is actively m
 
 
 ## Installation Options
+
+If you want a single walkthrough (install → launch → first LoRA), use [docs/getting_started.md](docs/getting_started.md). This section is the menu of install methods.
 
 You can run `kohya_ss` either **locally on your machine** or via **cloud-based solutions** like Colab or Runpod.
 

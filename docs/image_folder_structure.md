@@ -1,4 +1,4 @@
-# Drambootd, Lora and TI image folder structure
+# Dreambooth, LoRA and TI image folder structure
 
 To ensure successful training with Kohya, it is crucial to follow a specific folder structure that provides the necessary image repeats. Please adhere to the following structure precisely:
 

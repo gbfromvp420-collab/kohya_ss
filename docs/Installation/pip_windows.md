@@ -2,6 +2,8 @@
 
 Use this method if `uv` is not available or you prefer the traditional approach.
 
+New to Kohya's GUI? See [Getting started](../getting_started.md) for a first-run walkthrough. This page is the full Windows `pip` install reference.
+
 ## Table of Contents
 
 - [Prerequisites](#prerequisites)
@@ -16,7 +18,7 @@ Use this method if `uv` is not available or you prefer the traditional approach.
 
 ## Prerequisites
 
-- **Python 3.10.11**
+- **Python 3.10 or 3.11** (not 3.12 or newer). `pyproject.toml` requires `>=3.10,<3.12`. [Python 3.11.9](https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe) is the usual Windows choice.
 - **Git** – Required for cloning the repository
 - **NVIDIA CUDA Toolkit 12.8**
 - **NVIDIA GPU** – Required for training; VRAM needs vary
