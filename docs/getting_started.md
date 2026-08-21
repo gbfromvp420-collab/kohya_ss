@@ -67,6 +67,8 @@ Use the older pip + `setup` / `gui` scripts:
 | Windows | [pip_windows.md](Installation/pip_windows.md) → `setup.bat` | `gui.bat` |
 | Linux / macOS | [pip_linux.md](Installation/pip_linux.md) → `./setup.sh` | `./gui.sh` |
 
+On Windows, `setup.bat` opens a numbered menu. Type **`1`** and press Enter to install. Wait until it finishes (several minutes). Then type **`6`** to open the GUI, or close the menu (`7`) and run `gui.bat` yourself. Skip options 2–5 unless you have a specific reason. Do not mix this `venv` install with `gui-uv.bat` (that uses a separate `.venv`).
+
 ### Cloud / Docker
 
 | Option | Guide |
