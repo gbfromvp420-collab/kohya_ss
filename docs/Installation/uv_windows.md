@@ -2,6 +2,8 @@
 
 Recommended for most Windows users.
 
+New to Kohya's GUI? See [Getting started](../getting_started.md) for a first-run walkthrough. This page is the full Windows `uv` install reference.
+
 ## Table of Contents
 
 - [Prerequisites](#prerequisites)
@@ -13,9 +15,9 @@ Recommended for most Windows users.
 - 
 ## Prerequisites
 
-- [Python 3.11.9](https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe) – enable "Add to PATH"
+- [Python 3.11.9](https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe) – enable "Add to PATH". Python 3.10 also works; 3.12+ does not (`pyproject.toml` requires `>=3.10,<3.12`).
 > [!NOTE]
-> The `uv` environment will use the Python version specified in the `.python-version` file at the root of the repository. You can edit this file to change the Python version used by `uv`.
+> The `uv` environment will use the Python version specified in the `.python-version` file at the root of the repository (currently `3.11`). You can edit this file to change the Python version used by `uv`.
 - [Git for Windows](https://git-scm.com/download/win)
 - [CUDA Toolkit 12.8](https://developer.nvidia.com/cuda-12-8-0-download-archive?target_os=Windows&target_arch=x86_64)
 - **NVIDIA GPU** – Required for training; VRAM needs vary

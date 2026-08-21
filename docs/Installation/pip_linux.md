@@ -2,6 +2,8 @@
 
 Use this method if you prefer `pip` or are on macOS.
 
+New to Kohya's GUI? See [Getting started](../getting_started.md) for a first-run walkthrough. This page is the full Linux/macOS `pip` install reference.
+
 ## Table of Contents
 
 - [Linux – Installation (pip method)](#linux--installation-pip-method)
@@ -18,7 +20,7 @@ Use this method if you prefer `pip` or are on macOS.
 
 ## Prerequisites
 
-- **Python 3.10.9** (or higher, but below 3.13)
+- **Python 3.10 or 3.11** (not 3.12 or newer). `pyproject.toml` requires `>=3.10,<3.12`.
 - **Git** – Required for cloning the repository
 - **NVIDIA CUDA Toolkit 12.8**
 - **NVIDIA GPU** – Required for training; VRAM needs vary
